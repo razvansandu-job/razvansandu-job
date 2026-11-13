@@ -1,6 +1,6 @@
 # Hi, I'm Razvan Sandu | Backend & DevOps Engineer
 
-**Computer Science Undergraduate @ University of Catania**
+**CS Student @ UniCT | Backend & DevOps | Linux & Docker**
 
 ### My Journey: From Code to Infrastructure
 I started my journey exploring foundational logic and full-stack platforms, but quickly shifted my focus "up the stack." I realized that while writing code is essential, orchestrating the environments where that code lives—and ensuring they are lean, secure, and automated—is where the real challenge lies. Today, I bridge the gap between **Software Development** and **Cloud Infrastructure**.
