@@ -1,39 +1,46 @@
-# Hi, I'm Razvan Sandu | Backend & DevOps Engineer
-
-**CS Student @ UniCT | Backend & DevOps | Linux & Docker**
-
-### My Journey: From Code to Infrastructure
-I started my journey exploring foundational logic and full-stack platforms, but quickly shifted my focus "up the stack." I realized that while writing code is essential, orchestrating the environments where that code lives—and ensuring they are lean, secure, and automated—is where the real challenge lies. Today, I bridge the gap between **Software Development** and **Cloud Infrastructure**.
+# Hi, I'm Razvan Sandu 👋
+**CS Undergraduate @ UniCT | Junior Backend & DevOps Engineer**  
+*Catania, Italy · Native Italian & Romanian · English (B2)*
 
 ---
 
-###  Projects & Professional Experience
-- **Enterprise IT Apprenticeship (Advice srl):** Gained hands-on experience in application development and infrastructure orchestration within a corporate environment.
-- **Self-Hosted CI/CD Ecosystem:** Engineered a completely self-hosted deployment pipeline using GitLab CE, Docker Compose, custom Nginx Reverse Proxy with SAN-compliant Wildcard SSL, and GitLab Runners via Docker-in-Docker (DinD).
-- **Serverless Web Deployment:** Designed and deployed an interactive Next.js web application to Vercel, managing the full source code lifecycle and version control via GitHub.
+### About Me
+Computer Science student at the University of Catania (DMI) and former Technical Apprentice with hands-on experience in backend development, Linux system administration, and containerized DevOps workflows.  
+I focus on building clean, modular backend services and automating the environments where they run—keeping setups lean, reproducible, and secure.
+
+> *“Automating the boring stuff so I can build the cool stuff.”*
 
 ---
 
-### Technical Arsenal
-| Category | Tools & Technologies |
+### Experience & Key Projects
+- **Enterprise IT Apprenticeship (`Advice srl`)**: Developed custom backend modules in PHP/Magento 2 with scheduled cron jobs and SQL optimization, alongside containerized Linux dev environments (Docker Compose, Nginx) and GitLab CI/CD workflows.
+- **Self-Hosted CI/CD Stack**: Engineered a local/self-hosted deployment pipeline using GitLab CE, Docker Compose, custom Nginx reverse proxy with SAN wildcard SSL, and Docker-in-Docker (DinD) GitLab Runners.
+- **Full-Stack & Custom MVC Web Apps**: Built modular web applications from scratch in plain PHP/SQL (custom MVC routing) as well as interactive Next.js/TypeScript interfaces deployed on Vercel.
+
+---
+
+### Technical Stack
+
+| Area | Tools & Technologies |
 | :--- | :--- |
-| **Languages** | C++, Java, Python, Bash, PHP, JavaScript/Next.js |
-| **DevOps & Cloud** | AWS, Docker, Podman, Kubernetes, GitLab CI/CD, Ansible, Terraform |
-| **Infrastructure** | Linux Sysadmin (CentOS 9, Kali), Nginx, OpenSSL, Vercel |
-| **Data & Workspace** | MariaDB/SQL, SSH/CLI, Zsh, Ptyxis, DBeaver |
+| **OS & Scripting** | Linux (Fedora, Ubuntu, Kali, CentOS), Bash, Zsh, SSH/CLI |
+| **DevOps & Infra** | Docker, Docker Compose, Nginx (Reverse Proxy, OpenSSL), GitLab CI/CD, Git |
+| **Backend & Data** | PHP (Magento 2, Custom MVC), Java, Python, C, MariaDB / MySQL |
+| **Frontend & Deploy** | JavaScript, TypeScript, React, Next.js, Vercel |
+| **Currently Exploring** | Kubernetes, Ansible, Cloud Infrastructure (AWS), Systems Security |
 
 ---
 
-### The Pragmatic Philosophy
-- **Anti-Bloat:** I value code that is functional and concise.
-- **Automation-First:** If I have to do it twice, I write a script. I thrive in command-line environments and prioritize automated workflows.
-- **Security-Minded:** From IAM roles to secret management, I build with a "Zero Trust" mindset.
-- **Documentation:** I have a habit of documenting my work, for my own future reference and for anyone else who might maintain the system.
-
+### Engineering Principles
+- **Anti-Bloat:** Simple, readable, and maintainable solutions over unnecessary dependencies.
+- **Automation-First:** If a task repeats, script it or put it in a pipeline.
+- **Security-Minded:** Strict secret hygiene, least-privilege configurations, and clean environment isolation.
+- **Documentation:** Clear READMEs and reproducible setups so any system can be maintained smoothly.
 
 ---
 
-### Let's Connect
-Currently balancing my academic studies with deep dives into advanced Kubernetes orchestration and Linux server hardening.
+### Connect & Availability
+Currently available for **part-time roles (~15–20h/week)**, **working student positions**, or **flexible remote/freelance collaborations** in Backend & DevOps.
 
-*“Automating the boring stuff so I can build the cool stuff.”*
+- **LinkedIn:** [linkedin.com/in/razvan-sandu-3014423b1](https://www.linkedin.com/in/razvan-sandu-3014423b1/)
+- **Email:** [razvansandu.job@gmail.com](mailto:razvansandu.job@gmail.com)
